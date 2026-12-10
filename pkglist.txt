@@ -22,6 +22,7 @@ cpio
 dbeaver
 dnsmasq
 docker
+docker-buildx
 docker-compose
 dosfstools
 dotnet-sdk
@@ -45,7 +46,9 @@ git
 git-filter-repo
 github-cli
 gnome-calculator
+gnome-sound-recorder
 gnome-text-editor
+gptfdisk
 graphviz
 grim
 gst-plugin-pipewire
@@ -129,6 +132,7 @@ sddm
 slurp
 smartmontools
 socat
+sqlitebrowser
 starship
 stow
 telegram-desktop

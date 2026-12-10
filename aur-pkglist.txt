@@ -1,8 +1,11 @@
 android-studio
 bibata-cursor-theme-bin
+claude-desktop
 figma-agent-linux
 fpm
 git-wizard
+google-chrome
+ladybird-bin
 localsend-bin
 otf-manjari
 paru
@@ -12,5 +15,4 @@ python-questionary
 qrify
 watchman-bin
 yay
-yay-debug
 zen-browser-bin
