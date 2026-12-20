@@ -135,6 +135,7 @@ socat
 sqlitebrowser
 starship
 stow
+supertux
 telegram-desktop
 tmux
 transmission-gtk

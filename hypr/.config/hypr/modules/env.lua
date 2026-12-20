@@ -12,6 +12,8 @@ hl.env("QT_QPA_PLATFORMTHEME", "qt6ct")
 
 -- Toolkit Backend
 hl.env("GDK_BACKEND", "wayland,x11,*")
+-- GTK 4.24 binds ext-background-effect and Hyprland then skips blur on GTK4 windows; hide it
+hl.env("GDK_WAYLAND_DISABLE", "ext_background_effect_manager_v1")
 hl.env("QT_QPA_PLATFORM", "wayland;xcb")
 hl.env("SDL_VIDEODRIVER", "wayland")
 hl.env("CLUTTER_BACKEND", "wayland")
